@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Campus Feedback</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card">
+    <h1>Campus Feedback</h1>
+
+    <form id="feedbackForm" novalidate>
+      <label for="name">Name</label>
+      <input type="text" id="name" placeholder="Your name">
+
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="you@example.com">
+
+      <label for="feedback">Feedback (10-500 characters)</label>
+      <textarea id="feedback" rows="5" placeholder="Write your feedback here"></textarea>
+
+      <button type="submit">Submit</button>
+    </form>
+
+    <div id="message"></div>
+
+    <h2>Submitted feedback</h2>
+    <div id="output"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
